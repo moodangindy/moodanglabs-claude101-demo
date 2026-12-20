@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>moodanglabs | รับทำเว็บและเครื่องมือดิจิทัล</title>
+  <meta name="description" content="moodanglabs สตูดิโอเล็ก ๆ ที่ทำเว็บไซต์ เครื่องมือ และระบบอัตโนมัติให้ใช้งานได้จริง">
+  <meta name="theme-color" content="#ffc4bd">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai+Looped:wght@400;600&family=Mitr:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">ข้ามไปที่เนื้อหา</a>
+
+  <header class="top wrap">
+    <a class="top__name" href="#main">moodanglabs</a>
+    <nav aria-label="เมนูหลัก">
+      <a href="#work">ผลงาน</a>
+      <a href="#process">วิธีทำงาน</a>
+      <a href="#contact">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <h1>moodanglabs</h1>
+        <div class="hero__row">
+          <p>เราทำเว็บและเครื่องมือดิจิทัล<br>หั่นงานใหญ่ให้เป็นชิ้นที่ใช้ได้จริง</p>
+          <a class="btn" href="#contact">คุยเรื่องงานของคุณ</a>
+        </div>
+      </div>
+      <!-- วาดหมูแดงจากสคริปต์ท้ายไฟล์ -->
+      <svg id="pork" class="pork" viewBox="60 0 900 400" aria-hidden="true"></svg>
+    </section>
+
+    <section class="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <h2 id="services-title">เลือกชิ้นที่คุณต้องการ</h2>
+        <div class="services__grid">
+          <!-- แก้บริการได้ที่นี่: ปุ่มและข้อความเรียงลำดับตรงกัน -->
+          <div class="picks">
+            <button type="button" aria-controls="s0" aria-expanded="true">เว็บไซต์</button>
+            <button type="button" aria-controls="s1" aria-expanded="false">เครื่องมือภายในทีม</button>
+            <button type="button" aria-controls="s2" aria-expanded="false">ระบบอัตโนมัติ</button>
+            <button type="button" aria-controls="s3" aria-expanded="false">ต้นแบบไอเดียใหม่</button>
+          </div>
+          <div class="details" aria-live="polite">
+            <p id="s0">หน้าเว็บร้านค้า แบรนด์ หรือแคมเปญ ที่อ่านง่ายบนมือถือ และบอกลูกค้าชัดเจนว่าต้องทำอะไรต่อ</p>
+            <p id="s1" hidden>หน้าจอสำหรับงานที่ทีมทำซ้ำทุกวัน เช่น รับออร์เดอร์ เช็กสต็อก หรือสรุปยอด แทนไฟล์ที่ส่งต่อกันไปมา</p>
+            <p id="s2" hidden>เชื่อมแอปที่คุณใช้อยู่ให้ส่งข้อมูลหากันเอง คุณจะได้ไม่ต้องคัดลอกทีละช่อง</p>
+            <p id="s3" hidden>ทำไอเดียให้เป็นของที่กดลองได้ เพื่อให้คนจริงได้ใช้ก่อนที่คุณจะตัดสินใจลงทุนทำเต็มรูปแบบ</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="work wrap" id="work">
+      <div class="work__text">
+        <h2>หน้าเว็บร้านกาแฟ</h2>
+        <p>เชียงใหม่กาแฟอร่อย เป็นหน้าเว็บตัวอย่างสำหรับร้านกาแฟ มีเมนูที่กรองตามแบบร้อนหรือเย็น บรรยากาศร้าน และข้อมูลการเดินทาง</p>
+        <a class="link" href="../index.html">เปิดดูหน้าเว็บร้านกาแฟ</a>
+      </div>
+      <div class="work__view" aria-hidden="true">
+        <iframe src="../index.html" title="ตัวอย่างหน้าเว็บร้านกาแฟ" loading="lazy" tabindex="-1" inert></iframe>
+      </div>
+    </section>
+
+    <section class="process" id="process">
+      <div class="wrap">
+        <h2>จากคุยกันครั้งแรก ถึงวันที่ใช้งานจริง</h2>
+        <ol>
+          <li><h3>คุย</h3><p>เล่าปัญหาที่อยากแก้ เราช่วยเลือกว่าส่วนไหนควรทำก่อน</p></li>
+          <li><h3>ลอง</h3><p>คุณได้กดลองตัวอย่างตั้งแต่ต้น แล้วบอกเราว่าอะไรยังไม่ใช่</p></li>
+          <li><h3>ใช้</h3><p>เราเปิดใช้งานจริง พร้อมสอนวิธีแก้เนื้อหาด้วยตัวเอง</p></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contact" id="contact">
+    <div class="wrap">
+      <h2>มีงานชิ้นไหนอยากให้ช่วยหั่น</h2>
+      <p>เล่าสั้น ๆ ว่าอยากทำอะไร ใครจะเป็นคนใช้ และอยากใช้เมื่อไร</p>
+      <!-- TODO: เปลี่ยน hello@example.com เป็นอีเมลจริง (2 จุดในบรรทัดถัดไป) -->
+      <a class="contact__mail" href="mailto:hello@example.com">hello@example.com</a>
+      <p class="contact__note">อีเมลนี้เป็นตัวอย่าง เปลี่ยนเป็นของจริงก่อนเผยแพร่</p>
+    </div>
+  </footer>
+  <script>
+/* หมูแดงหนึ่งชิ้นใหญ่ + สี่แว่น: แว่นที่ n ตรงกับบริการที่ n */
+const pork = document.getElementById("pork");
+const buttons = [...document.querySelectorAll(".picks button")];
+const calm = matchMedia("(prefers-reduced-motion: reduce)");
+
+// หน้าตัดแต่ละตำแหน่ง: [x, รัศมีแนวตั้ง]
+const cuts = [[420, 101], [475, 104], [530, 102], [585, 98], [640, 92]];
+const CY = 205, SLANT = 0.36, GAP = 62;
+
+const face = ([x, r]) => `
+  <ellipse cx="${x}" cy="${CY}" rx="${r * SLANT}" ry="${r}" fill="#8f0c22"/>
+  <ellipse cx="${x + 1}" cy="${CY}" rx="${r * SLANT - 5}" ry="${r - 8}" fill="#f08c86"/>
+  <ellipse cx="${x + 2}" cy="${CY + 2}" rx="${r * SLANT - 11}" ry="${r - 22}" fill="#ffd3cb"/>
+  <path d="M${x - 10} ${CY - 48}q14 22 4 46t8 48M${x + 11} ${CY - 34}q-9 20 1 40" fill="none" stroke="#f3a29b" stroke-width="4" stroke-linecap="round"/>`;
+
+const slice = (a, b, i) => `
+  <g class="piece" data-i="${i}">
+    <path d="M${a[0]} ${CY - a[1]}L${b[0]} ${CY - b[1]}A${b[1] * SLANT} ${b[1]} 0 0 1 ${b[0]} ${CY + b[1]}L${a[0]} ${CY + a[1]}A${a[1] * SLANT} ${a[1]} 0 0 1 ${a[0]} ${CY - a[1]}Z" fill="url(#glaze)"/>
+    <path d="M${a[0] + 4} ${CY - 70}l28 2" stroke="#ff8d86" stroke-width="7" stroke-linecap="round" opacity=".7"/>
+    ${face(b)}
+  </g>`;
+
+const cucumber = (x, y) => `
+  <g transform="translate(${x} ${y})">
+    <ellipse rx="47" ry="22" cy="6" fill="#1f5c3a"/><ellipse rx="47" ry="22" fill="#2f7d4f"/>
+    <ellipse rx="41" ry="18" fill="#e6f4d8"/><ellipse rx="25" ry="10" fill="#cbe6b8"/>
+    <path d="M-14 0h6M8 0h6M-3 -5h6M-3 5h6" stroke="#f9fff2" stroke-width="3" stroke-linecap="round"/>
+  </g>`;
+
+pork.innerHTML = `
+  <defs><linearGradient id="glaze" gradientUnits="userSpaceOnUse" x1="0" y1="100" x2="0" y2="310">
+    <stop offset="0" stop-color="#7a0a1d"/><stop offset=".22" stop-color="#d3203a"/>
+    <stop offset=".62" stop-color="#b5142d"/><stop offset="1" stop-color="#5a0817"/>
+  </linearGradient></defs>
+  <ellipse cx="510" cy="318" rx="440" ry="76" fill="#d9e3e0"/>
+  <ellipse cx="510" cy="306" rx="440" ry="76" fill="#f7faf9"/>
+  <ellipse cx="510" cy="302" rx="372" ry="55" fill="none" stroke="#b5142d" stroke-width="4"/>
+  <ellipse cx="400" cy="306" rx="290" ry="26" fill="#4d0715" opacity=".16"/>
+  <g class="piece">
+    <path d="M420 ${CY - 101}C340 92 250 98 190 128C130 152 112 190 122 228C136 278 200 300 280 304C340 308 380 308 420 ${CY + 101}Z" fill="url(#glaze)"/>
+    <path d="M178 152q60 -32 128 -32M332 117l34 -2" fill="none" stroke="#ff8d86" stroke-width="9" stroke-linecap="round" opacity=".75"/>
+    <path d="M196 196q42 26 92 8M310 168q30 18 70 6M226 258q50 14 104 -4M146 206q8 22 24 32" fill="none" stroke="#4d0715" stroke-width="9" stroke-linecap="round" opacity=".5"/>
+    ${face(cuts[0])}
+  </g>
+  ${cuts.slice(1).map((c, i) => slice(cuts[i], c, 3 - i)).join("")}
+  ${cucumber(262, 334)}${cucumber(338, 346)}${cucumber(414, 340)}
+  <g class="knife">
+    <path d="M-12 -80h24v250q-12 8 -24 0z" fill="#e9efee"/><path d="M-12 -80h7v252q-4 -1 -7 -2z" fill="#aebbb8"/>
+    <rect x="-13" y="-190" width="26" height="116" rx="11" fill="#4d0715"/>
+  </g>`;
+
+const knife = pork.querySelector(".knife");
+const slices = [...pork.querySelectorAll(".piece[data-i]")];
+let current = -1;
+
+function select(n) {
+  const cutting = n > current;
+  buttons.forEach((b, i) => {
+    b.setAttribute("aria-expanded", i === n);
+    document.getElementById(b.getAttribute("aria-controls")).hidden = i !== n;
+  });
+  // แว่น 0 อยู่ขวาสุด ทุกแว่นที่หั่นแล้วเลื่อนออก เว้นระยะเท่ากัน
+  const spread = () => slices.forEach(s => {
+    const i = +s.dataset.i;
+    s.style.transform = i <= n ? `translateX(${(n - i + 1) * GAP}px)` : "none";
+  });
+  current = n;
+  if (!cutting || calm.matches || !knife.animate) return spread();
+  const x = cuts[3 - n][0];
+  knife.animate([
+    { transform: `translate(${x}px,-190px)`, opacity: 0 },
+    { transform: `translate(${x}px,-60px)`, opacity: 1, offset: .35 },
+    { transform: `translate(${x}px,125px)`, opacity: 1, offset: .55 },
+    { transform: `translate(${x}px,125px)`, opacity: 1, offset: .65 },
+    { transform: `translate(${x}px,-190px)`, opacity: 0 }
+  ], { duration: 620, easing: "ease-in-out" });
+  setTimeout(() => { if (current === n) spread(); }, 350);
+}
+
+buttons.forEach((b, i) => b.addEventListener("click", () => select(i)));
+pork.addEventListener("click", () => select((current + 1) % buttons.length));
+setTimeout(() => select(0), 500);
+
+/* ย่อหน้าเว็บตัวอย่างให้พอดีกรอบ */
+const view = document.querySelector(".work__view");
+new ResizeObserver(() => {
+  view.firstElementChild.style.transform = `scale(${view.clientWidth / 1280})`;
+}).observe(view);
+</script>
+</body>
+</html>
